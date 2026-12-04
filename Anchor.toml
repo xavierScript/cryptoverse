@@ -1,0 +1,22 @@
+skip_local_validator = true
+
+[toolchain]
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+cryptoverse = "ArWct4kyAHkPgt9G97QLEQg9wj6YJ1p4ByvVDonkq7hp"
+
+[programs.devnet]
+cryptoverse = "ArWct4kyAHkPgt9G97QLEQg9wj6YJ1p4ByvVDonkq7hp"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "cargo test"
+
+[hooks]

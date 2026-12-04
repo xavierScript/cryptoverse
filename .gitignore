@@ -1,0 +1,20 @@
+.anchor
+.DS_Store
+target
+**/*.rs.bk
+node_modules
+test-ledger
+.yarn
+.surfpool
+
+# Next.js & frontend build artifacts
+.next
+out
+*.tsbuildinfo
+
+# Environment & secrets — NEVER commit API keys
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.keypair.json
